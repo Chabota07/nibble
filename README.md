@@ -116,6 +116,15 @@ GitHub builds and publishes the site for you. The recipe is `.github/workflows/p
 - Python in the page covers the core language and common modules, but not NumPy or pandas. C++ and Java run in VS Code, not in the page.
 - Written tasks are marked by the student with the marking key.
 
+## Being found on Google
+
+Search engines ignore everything after `#` in an address. So the published site also has a plain page for every lesson under `learn/`, made by `tools/build-pages.js`, and a list of them in `sitemap.xml`. If the site ever moves, change `url` in `data/site.js` and the addresses near the top of `index.html`.
+
+## Licence
+
+- Lessons, tasks, diagrams and PDFs: [CC BY 4.0](LICENSE-CONTENT.md). Share and change them, with credit.
+- Website code: [MIT](LICENSE).
+
 ## Credits
 
 Python: [Skulpt](https://skulpt.org). SQL: [sql.js](https://sql.js.org) (SQLite). Font: Atkinson Hyperlegible Next and Mono. Their licences are in `vendor`.

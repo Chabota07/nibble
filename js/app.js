@@ -254,6 +254,7 @@
     main.innerHTML = `<article class="prose"><h1>Help and backup</h1><h2>Keep your progress safe</h2><p>Progress, notes and code are stored in this browser. Clearing your browser data deletes them, so download a backup now and then.</p><div class="row"><button class="primary ex">Download my progress</button><label class="btn">Load a backup<input class="im vh" type="file" accept=".json"></label><button class="wipe">Delete my progress</button></div><div class="wq"></div>
       <h2>Getting the most from a course</h2><ol><li>Read a lesson and run its code. Change something and predict what will happen.</li><li>Answer the "Check yourself" questions before you open them.</li><li>Do the tasks with the solution closed, then mark yourself with the key.</li><li>Take the quiz a few days later, not straight away.</li></ol>
       <h2>Found a mistake?</h2><p>Use <b>Report a mistake on this page</b> at the bottom of any page.</p>
+      <h2>Sharing the material</h2><p>You may copy, print, translate and change the lessons, tasks and PDFs, even for a class, if you give credit to Nibble by Chabota (${esc(SITE.url)}) and link to the <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0 licence</a>. The website code uses the MIT licence.</p>
       <h2>Keyboard</h2><p>Press <code>/</code> to search. In a code editor, press Ctrl + Enter to run.</p>
       <h2>Editing the site in VS Code</h2><ul><li>Lessons, tasks and quizzes are text files in <code>content</code>. After a change, open the Terminal menu, choose Run Build Task, and refresh.</li><li>Challenges, word list, links and projects are in <code>data/extras.js</code>.</li><li>Your own PDFs are listed in <code>data/my-pdfs.js</code>.</li><li>Where reports go is set in <code>data/site.js</code>.</li><li>Colours are at the top of <code>css/style.css</code>.</li></ul><p>The <code>README.md</code> file has the full guide, including how to put the site online.</p>
       <h2>If something does not work</h2><ul><li><b>Code does not run:</b> keep the <code>vendor</code> folder beside <code>index.html</code>.</li><li><b>A PDF will not open:</b> keep the <code>pdfs</code> folder too.</li><li><b>A page is blank after an edit:</b> press F12 and read the first red message in the Console.</li></ul></article>`;
@@ -298,7 +299,7 @@
     else if (Object.hasOwn(simple, a || '')) simple[a || '']();
     else ok = false;
     if (!ok) main.innerHTML = '<h1>That page does not exist</h1><p>The address may be mistyped. Use the search box, or <a href="#/courses">choose a course</a>.</p>';
-    const h = $('h1'); document.title = (a && h ? h.textContent + ' | ' : '') + 'Nibble: learn computer science';
+    const h = $('h1'); document.title = (a && h ? h.textContent + ' | ' : '') + 'Nibble: learn computer science free';
     if (a !== 'report') seen = { t: a && h ? (c ? c.title + ', ' : '') + h.textContent : 'Home', h: location.hash || '#/' };
     const top = { course: 'courses', sheets: 'downloads', glossary: 'more', flashcards: 'more', resources: 'more', roadmap: 'more', saved: 'more', study: 'more', help: 'more' }[a] || a;
     document.querySelectorAll('#nav a').forEach(x => x.getAttribute('href') === '#/' + top ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current'));

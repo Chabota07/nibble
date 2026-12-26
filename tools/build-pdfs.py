@@ -53,7 +53,7 @@ def main():
             for name, title, body in jobs():
                 tmp.write_text(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{e(title)}</title><link rel="stylesheet" href="css/style.css"><style>{CSS}</style></head><body><main>{body}</main></body></html>', encoding="utf-8")
                 page.goto(tmp.as_uri()); page.evaluate("document.fonts.ready")
-                foot = f'<div style="font:8px sans-serif;color:#555;width:100%;padding:0 16mm;display:flex;justify-content:space-between"><span>{e(title)}</span><span class="pageNumber"></span></div>'
+                foot = f'<div style="font:8px sans-serif;color:#555;width:100%;padding:0 16mm;display:flex;justify-content:space-between"><span>{e(title)}. Nibble by Chabota, CC BY 4.0</span><span class="pageNumber"></span></div>'
                 page.pdf(path=str(OUT / f"{name}.pdf"), format="A4", print_background=True, display_header_footer=True, header_template="<span></span>", footer_template=foot, margin={"top": "15mm", "bottom": "17mm", "left": "16mm", "right": "16mm"}, tagged=True, outline=True)
                 n += 1
             browser.close(); print(n, "PDFs written to", OUT)
