@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Rebuild lessons", "type": "shell", "command": "node tools/build.js", "group": { "kind": "build", "isDefault": true }, "problemMatcher": [] },
+    { "label": "Rebuild PDFs", "type": "shell", "command": "python tools/build-pdfs.py", "problemMatcher": [] }
+  ]
+}

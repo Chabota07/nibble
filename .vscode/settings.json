@@ -1,0 +1,1 @@
+{ "search.exclude": { "vendor": true, "pdfs": true, "data/courses.js": true }, "files.associations": { "*.md": "markdown" } }
