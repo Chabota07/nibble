@@ -56,7 +56,7 @@ jobs:
       - name: Collect the website files
         run: |
           mkdir _site
-          cp -r index.html .nojekyll css js data vendor pdfs LICENSE LICENSE-CONTENT.md _site/
+          cp -r index.html google*.html .nojekyll css js data vendor pdfs LICENSE LICENSE-CONTENT.md _site/
           node tools/build-pages.js _site
 
       - name: Check that GitHub Pages is turned on

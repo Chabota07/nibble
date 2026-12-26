@@ -120,6 +120,8 @@ GitHub builds and publishes the site for you. The recipe is `.github/workflows/p
 
 Search engines ignore everything after `#` in an address. So the published site also has a plain page for every lesson under `learn/`, made by `tools/build-pages.js`, and a list of them in `sitemap.xml`. If the site ever moves, change `url` in `data/site.js` and the addresses near the top of `index.html`.
 
+Two things prove to Google that the site is yours, so do not delete them: the `google….html` file and the `google-site-verification` line in `index.html`. Search Console (https://search.google.com/search-console) shows what people searched for and which pages are listed.
+
 ## Licence
 
 - Lessons, tasks, diagrams and PDFs: [CC BY 4.0](LICENSE-CONTENT.md). Share and change them, with credit.
